@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/lrfoundation/world_risk_poll_data",
+  "license": "CC BY-SA 4.0",
+  "waves": [
+    {"year": 2019, "rows": 154195, "countries": 142, "columns": 245, "file": "WRP_2019/WRP_2019.csv"},
+    {"year": 2021, "rows": 125911, "countries": 121, "columns": 270, "file": "WRP_2021/WRP_2021.csv"},
+    {"year": 2023, "rows": 146910, "countries": 142, "columns": 325, "file": "WRP_2023/WRP_2023.csv"},
+    {"year": 2025, "rows": 143459, "countries": 140, "columns": 228, "file": "WRP_2025/WRP_2025.csv"}
+  ],
+  "notes": "CSV plus each wave's data dictionary, README, and methodology PDF. SPSS and Parquet copies on the source repo are the same respondents and were not downloaded."
+}
